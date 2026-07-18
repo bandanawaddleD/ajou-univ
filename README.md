@@ -1,4 +1,4 @@
-# ROS2 Publisher / Subscriber 실습
+# ROS2 과제1
 
 ## 1. talker.py
 
